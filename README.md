@@ -49,6 +49,6 @@ Keep your device secure and do not share your app's passcode or signing credenti
 
 ## Status
 
-This is a personal Android project which i made for myself so the whole app is according to my aesthetic.
+This is a personal Android project which i made for myself so the whole app is according to my aesthetic. I have a plan of adding stylus to this so i can access it in my tab and write entries using that, will think abt it whenever i get bored of typing notes in phone...okay then thats it, Bye.
 
 
