@@ -2,13 +2,13 @@
 
 A personal diary and life-list Android app built with **Kotlin** and **Jetpack Compose**.
 
-LIKHiPEDIA is designed as a private, personal space for writing down thoughts, keeping meaningful memories, tracking dreams, and creating a small record of the things that matter to you.
+LIKHiPEDIA is designed as a private, personal space for writing down thoughts, keeping meaningful memories, tracking dreams, and creating a small record of the things that matter to you, mainly i designed it for Myself so it is 70% personalized but anyone can use it. I personally love its color pallette and aesthetic.
 
 ## Features
 
 - **Private diary** — create and save personal diary entries.
 - **Passcode protection** — protect the diary with a local passcode.
-- **Security questions** — set up recovery questions for forgotten passcodes.
+- **Security questions** — set up 7 recovery questions for forgotten passcodes.
 - **Personal profile** — save your name, profile information, favorites, and a profile photo.
 - **Bucket list** — add dreams and experiences you want to accomplish, mark them complete, favorite them, and add completion notes.
 - **Explore** — browse and manage bucket-list items.
@@ -33,7 +33,7 @@ LIKHiPEDIA is designed as a private, personal space for writing down thoughts, k
 - **Version:** 1.0
 - **Java compatibility:** Java 11
 
-## Getting Started
+## If u want to get it...
 
 1. Clone this repository.
 2. Open the project in **Android Studio**.
@@ -41,16 +41,14 @@ LIKHiPEDIA is designed as a private, personal space for writing down thoughts, k
 4. Select an Android emulator or connected Android device.
 5. Build and run the `app` module.
 
-## Privacy
+## Privacy 
 
 LIKHiPEDIA is designed around local-first personal data storage. Diary entries, profile information, bucket-list data, and security information are stored locally by the application rather than requiring a backend service.
 
-Keep your device secure and do not share your app's passcode or signing credentials.
+Keep your device secure and do not share your app's passcode or signing credentials, u can add your own security questions for the password reset.
 
 ## Status
 
-This is a personal Android project currently under development.
+This is a personal Android project which i made for myself so the whole app is according to my aesthetic.
 
-## License
 
-No open-source license has been specified yet. Unless a license is added to this repository, all rights are reserved by the project owner.
